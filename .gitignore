@@ -1,0 +1,14 @@
+node_modules/
+dist/
+build/
+_installer/
+installer_output/
+.npmrc.local
+
+# FFmpeg 二进制（约 111MB）不进仓库，克隆后按需下载
+assets/ffmpeg/
+*.zip
+
+# 运行时日志与用户数据
+*.log
+.DS_Store

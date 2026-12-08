@@ -1,0 +1,58 @@
+{
+  "name": "m3utools",
+  "productName": "M3U工具箱",
+  "version": "2.0.0",
+  "private": true,
+  "license": "MIT",
+  "description": "M3U工具箱 —— 直播源检测与搜索工具箱（Electron + Vue 3），完全独立原创",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "fetch:ffmpeg": "node scripts/fetch-ffmpeg.mjs",
+    "assemble": "node scripts/assemble.mjs",
+    "dist": "vite build && node scripts/assemble.mjs",
+    "installer:prepare": "node scripts/prepare-installer.mjs",
+    "installer": "vite build && node scripts/prepare-installer.mjs && electron-builder --win nsis --x64"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.1.4",
+    "electron": "^31.0.0",
+    "electron-builder": "^24.13.3",
+    "rcedit": "^5.0.1",
+    "vite": "^5.4.8"
+  },
+  "dependencies": {
+    "vue": "^3.5.11"
+  },
+  "build": {
+    "appId": "com.m3utools.app",
+    "productName": "M3U工具箱",
+    "directories": {
+      "app": "_installer/app",
+      "output": "installer_output"
+    },
+    "extraResources": [
+      { "from": "_installer/resources", "to": "." }
+    ],
+    "files": [
+      "**/*"
+    ],
+    "win": {
+      "icon": "assets/app.ico",
+      "target": "nsis",
+      "artifactName": "M3U工具箱-安装版-${version}.${ext}"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "M3U工具箱",
+      "installerLanguages": ["zh_CN", "en_US"],
+      "language": "2052",
+      "deleteAppDataOnUninstall": false
+    }
+  }
+}
