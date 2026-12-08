@@ -34,25 +34,22 @@
 
 ## 推荐仓库（自行添加）
 
-程序源码不内置任何直播源地址。以下是 12 个公开仓库，按需在「仓库管理 → 添加仓库」中填入 **raw 地址**即可使用。
-这些仓库的内容由各自作者维护，版权归各自作者所有；是否使用、如何使用请自行判断并遵守当地法律法规。
+程序不内置任何直播源地址。以下 12 个公开仓库，按需在「仓库管理 → 添加仓库」填入 raw 地址即可；内容由各作者维护，版权归各自作者，使用请自行判断并遵守当地法律法规。
 
-| # | 仓库 | raw 地址 | 说明 |
-|---|---|---|---|
-| 1 | [Guovin/iptv-api](https://github.com/Guovin/iptv-api) | `https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u` | 每日 6:00 / 18:00 更新，央视、卫视、地方台齐全，附带 EPG 与台标 |
-| 2 | [CCSH/IPTV](https://github.com/CCSH/IPTV) | `https://raw.githubusercontent.com/CCSH/IPTV/main/live_lite.m3u` | GitHub Actions 每天多次更新，含中国香港/澳门/台湾共 400+ 条，体积小 |
-| 3 | [jiangnan1224/iptv_ipv4_live](https://github.com/jiangnan1224/iptv_ipv4_live) | `https://raw.githubusercontent.com/jiangnan1224/iptv_ipv4_live/main/live.m3u` | 纯 IPv4 国内源，每日更新，适合不开 IPv6 的用户 |
-| 4 | [hujingguang/ChinaIPTV](https://github.com/hujingguang/ChinaIPTV) | `https://raw.githubusercontent.com/hujingguang/ChinaIPTV/main/cnTV2_GuoNei.m3u8` | 纯卫视源，每小时更新，数量不多但可用率高 |
-| 5 | [best-fan/iptv-sources（央视）](https://github.com/best-fan/iptv-sources) | `https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_cctv.m3u8` | 央视各频道专场，Jenkins 每日构建 |
-| 6 | [best-fan/iptv-sources（地方）](https://github.com/best-fan/iptv-sources) | `https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_province.m3u8` | 省级、地方台专场，Jenkins 每日构建 |
-| 7 | [jn950/live](https://github.com/jn950/live) | `https://raw.githubusercontent.com/jn950/live/main/tv/holive.m3u` | 中国港澳台 + 地方台混编，每日自动更新 |
-| 8 | [akiralereal/iptv](https://github.com/akiralereal/iptv) | `https://raw.githubusercontent.com/akiralereal/iptv/main/IPTV.m3u` | 央视频 / 咪咕聚合，800+ 条，更新较慢但条数多 |
-| 9 | [iptv-org/iptv（中国大陆）](https://github.com/iptv-org/iptv) | `https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u` | iptv-org 官方分地区列表，只取 cn |
-| 10 | [iptv-org/iptv（中国香港）](https://github.com/iptv-org/iptv) | `https://raw.githubusercontent.com/iptv-org/iptv/master/streams/hk.m3u` | iptv-org 官方分地区列表，只取 hk |
-| 11 | [iptv-org/iptv（中国澳门）](https://github.com/iptv-org/iptv) | `https://raw.githubusercontent.com/iptv-org/iptv/master/streams/mo.m3u` | iptv-org 官方分地区列表，只取 mo |
-| 12 | [iptv-org/iptv（中国台湾）](https://github.com/iptv-org/iptv) | `https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tw.m3u` | iptv-org 官方分地区列表，只取 tw |
+1. [Guovin/iptv-api](https://github.com/Guovin/iptv-api) — 央视/卫视/地方台齐全，带 EPG 台标 · `https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u`
+2. [CCSH/IPTV](https://github.com/CCSH/IPTV) — 港澳台 400+ 条，体积小 · `https://raw.githubusercontent.com/CCSH/IPTV/main/live_lite.m3u`
+3. [jiangnan1224/iptv_ipv4_live](https://github.com/jiangnan1224/iptv_ipv4_live) — 纯 IPv4 国内源 · `https://raw.githubusercontent.com/jiangnan1224/iptv_ipv4_live/main/live.m3u`
+4. [hujingguang/ChinaIPTV](https://github.com/hujingguang/ChinaIPTV) — 纯卫视，每小时更新 · `https://raw.githubusercontent.com/hujingguang/ChinaIPTV/main/cnTV2_GuoNei.m3u8`
+5. [best-fan/iptv-sources](https://github.com/best-fan/iptv-sources) — 央视专场 · `https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_cctv.m3u8`
+6. [best-fan/iptv-sources](https://github.com/best-fan/iptv-sources) — 省级/地方台专场 · `https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_province.m3u8`
+7. [jn950/live](https://github.com/jn950/live) — 港澳台 + 地方台混编 · `https://raw.githubusercontent.com/jn950/live/main/tv/holive.m3u`
+8. [akiralereal/iptv](https://github.com/akiralereal/iptv) — 央视频/咪咕聚合 800+ 条 · `https://raw.githubusercontent.com/akiralereal/iptv/main/IPTV.m3u`
+9. [iptv-org/iptv](https://github.com/iptv-org/iptv) — 中国大陆 cn · `https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u`
+10. [iptv-org/iptv](https://github.com/iptv-org/iptv) — 中国香港 hk · `https://raw.githubusercontent.com/iptv-org/iptv/master/streams/hk.m3u`
+11. [iptv-org/iptv](https://github.com/iptv-org/iptv) — 中国澳门 mo · `https://raw.githubusercontent.com/iptv-org/iptv/master/streams/mo.m3u`
+12. [iptv-org/iptv](https://github.com/iptv-org/iptv) — 中国台湾 tw · `https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tw.m3u`
 
-如果你想恢复成"打开就有"的内置仓库，把上面任意条目按 `{ "file": "自定义文件名.m3u", "repo": "...", "desc": "...", "url": "raw 地址" }` 的格式填进 `electron/sources.builtin.json` 数组即可。
+想恢复成内置仓库：把条目按 `{"file","repo","desc","url"}` 格式填进 `electron/sources.builtin.json` 数组即可。
 
 ## 从源码构建
 
@@ -65,19 +62,6 @@ npm run assemble            # 组装可运行目录到 build/（含图标与 ffp
 ```
 
 启动：`build/M3U工具箱.exe`（Windows）。绿色版免安装，解压即用。
-
-### 安装版（Windows）
-
-不想用绿色版的话，可以打一个标准安装包（开始菜单 + 桌面快捷方式 + 控制面板卸载）：
-
-```bash
-npm run fetch:ffmpeg           # 若还没下载 FFmpeg
-npm run installer              # 构建前端 + staging + NSIS 打包
-```
-
-产物在 `installer_output/M3U工具箱-安装版-<版本>.exe`。安装后程序数据仍放在用户目录（`%APPDATA%\m3utools`），卸载不会删除你的列表与设置。
-
-安装包首次启动会自带一份空的 sources 目录；从「仓库管理」更新仓库即可开始搜索。
 
 `fetch:ffmpeg` 从 FFmpeg-Builds 下载 LGPL shared 构建并校验 sha256。网络不通时可手动下载
 `ffmpeg-master-latest-win64-lgpl-shared.zip` 后执行 `npm run fetch:ffmpeg -- --zip <本地 zip 路径>`。
