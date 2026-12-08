@@ -51,25 +51,6 @@
 
 想恢复成内置仓库：把条目按 `{"file","repo","desc","url"}` 格式填进 `electron/sources.builtin.json` 数组即可。
 
-## 从源码构建
-
-```bash
-npm install                 # 安装依赖（含 Electron、rcedit）
-npm run fetch:ffmpeg        # 下载 LGPL 版 FFmpeg 到 assets/ffmpeg/（约 80MB，仓库不含二进制）
-npm run build               # Vite 构建前端到 dist/
-npm run assemble            # 组装可运行目录到 build/（含图标与 ffprobe）
-# 或跳过前两步之后：npm run dist
-```
-
-启动：`build/M3U工具箱.exe`（Windows）。绿色版免安装，解压即用。
-
-`fetch:ffmpeg` 从 FFmpeg-Builds 下载 LGPL shared 构建并校验 sha256。网络不通时可手动下载
-`ffmpeg-master-latest-win64-lgpl-shared.zip` 后执行 `npm run fetch:ffmpeg -- --zip <本地 zip 路径>`。
-
-组装脚本会把 `assets/app.ico` 写进 exe 图标与产品信息，并把 `assets/ffmpeg/` 下的 ffprobe / ffplay 打包进去。「HTTP 探测」无需 ffprobe；「ffprobe 探测」引擎和一键播放需要它们，缺失时 assemble 会明确提示先下载。
-
-开发模式：`npm run dev` 启动 Vite，再用 `M3UTOOLS_DEV_URL=http://localhost:5173 npm start` 让 Electron 加载它。内部标识统一为 `m3utools`（app id / 存储键 / UA / exe InternalName），产品显示名仍为「M3U工具箱」。
-
 ## 隐私与安全
 
 所有数据（列表、设置、仓库）都保存在本机 userData 目录，不上传、不联网上报。唯一的联网行为是「关于」页手动点击「检查更新」——它只向 GitHub Releases 发一个只读请求获取最新版本号，不上传你的任何信息，也不会在后台自动执行。程序默认不内置任何仓库地址；你添加的仓库均为公开 GitHub 项目，其内容由各自作者维护。Electron 侧关闭 nodeIntegration、开启 webSecurity 与沙箱，preload 只暴露白名单方法。
