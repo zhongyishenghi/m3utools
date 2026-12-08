@@ -6,6 +6,19 @@
 - 完全在本机运行：不上传检测数据、无需注册登录、搜索服务只监听 `127.0.0.1`。
 - Vue 3 + Vite + Electron，源码 MIT 开源；随程序分发的 FFmpeg 为 LGPL v3 构建，不随源码仓库分发。
 
+## 下载
+
+到 [**Releases**](https://github.com/zhongyishenghi/m3utools/releases/latest) 下载最新版本：
+
+| 版本 | 文件 | 说明 |
+|---|---|---|
+| 安装版（推荐） | `M3U-Toolbox-2.0.0-Setup-x64.exe` | NSIS 安装向导，自动创建开始菜单与桌面快捷方式，可在控制面板卸载；卸载不删你的列表和设置 |
+| 绿色版 | `M3U-Toolbox-2.0.0-Portable-x64.zip` | 解压到任意目录，双击 `M3U工具箱.exe` 即用，不写注册表 |
+
+仅支持 **Windows 10 / 11 x64**。程序未购买代码签名证书，首次运行 SmartScreen 会提示「Windows 已保护你的电脑」，点 **更多信息 → 仍要运行** 即可。
+
+安装版与绿色版共用同一份用户数据（`%APPDATA%\m3utools`），可随时互换。
+
 ## 功能
 
 - **导入**：文件选择、剪贴板、直接粘贴文本，支持 m3u / m3u8 / txt（含「名称,地址」）。
