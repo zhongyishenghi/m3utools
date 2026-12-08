@@ -70,15 +70,6 @@ npm run assemble            # 组装可运行目录到 build/（含图标与 ffp
 
 开发模式：`npm run dev` 启动 Vite，再用 `M3UTOOLS_DEV_URL=http://localhost:5173 npm start` 让 Electron 加载它。内部标识统一为 `m3utools`（app id / 存储键 / UA / exe InternalName），产品显示名仍为「M3U工具箱」。
 
-## 目录结构
-
-- `src/`：前端源码（检测 / 仓库管理 / 设置 / 关于四个页面）
-- `electron/`：主进程与白名单 preload（仓库、探测、搜索、IPC）
-- `assets/`：图标（ico/png）；`assets/ffmpeg/` 为按需下载的二进制（不进仓库）
-- `electron/sources.builtin.json`：内置仓库清单，默认为空 `[]`；推荐地址见上方章节
-- `scripts/assemble.mjs`：组装与 exe 品牌化脚本
-- `scripts/fetch-ffmpeg.mjs`：FFmpeg 下载与校验脚本
-
 ## 隐私与安全
 
 所有数据（列表、设置、仓库）都保存在本机 userData 目录，不上传、不联网上报。唯一的联网行为是「关于」页手动点击「检查更新」——它只向 GitHub Releases 发一个只读请求获取最新版本号，不上传你的任何信息，也不会在后台自动执行。程序默认不内置任何仓库地址；你添加的仓库均为公开 GitHub 项目，其内容由各自作者维护。Electron 侧关闭 nodeIntegration、开启 webSecurity 与沙箱，preload 只暴露白名单方法。
