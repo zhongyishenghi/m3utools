@@ -83,10 +83,6 @@ npm run assemble            # 组装可运行目录到 build/（含图标与 ffp
 
 所有数据（列表、设置、仓库）都保存在本机 userData 目录，不上传、不联网上报。唯一的联网行为是「关于」页手动点击「检查更新」——它只向 GitHub Releases 发一个只读请求获取最新版本号，不上传你的任何信息，也不会在后台自动执行。程序默认不内置任何仓库地址；你添加的仓库均为公开 GitHub 项目，其内容由各自作者维护。Electron 侧关闭 nodeIntegration、开启 webSecurity 与沙箱，preload 只暴露白名单方法。
 
-### 关于安装量统计
-
-本程序**不含任何统计或埋点代码**，不会统计安装量、使用次数或任何行为数据。如需了解安装规模，请以 GitHub Releases 各版本的**下载次数**为准（发布后在仓库 Releases 页面即可看到）——这样既能掌握数据量，又完全不触碰用户隐私。
-
 ## 开源与授权
 
 本项目源码以 [MIT](./LICENSE) 协议发布。第三方组件（Electron / Vue / Vite / rcedit / FFmpeg）
